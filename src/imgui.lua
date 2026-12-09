@@ -5,14 +5,14 @@ local previousConfig = {
 }
 
 rom.gui.add_imgui(function()
-    if rom.ImGui.Begin("ActivateEncounter") then
+    if rom.ImGui.Begin("SpawnEncounter") then
         DrawMenu()
         rom.ImGui.End()
     end
 end)
 
 rom.gui.add_to_menu_bar(function()
-    if rom.ImGui.BeginMenu("ActivateEncounter") then
+    if rom.ImGui.BeginMenu("SpawnEncounter") then
         DrawMenu()
         rom.ImGui.EndMenu()
     end
@@ -79,24 +79,6 @@ function DrawMenu()
             encounter = config.encounter,
             biome = config.biome,
             type = config.type,
-        })
-    end
-
-    rom.ImGui.Text("Control Time")
-
-    clicked = rom.ImGui.Button("Stop")
-    if clicked then
-        thread(GameplaySetElapsedTimeMultiplier, {
-            ElapsedTimeMultiplier = 0.01,
-            Force = true,
-        })
-    end
-
-    rom.ImGui.SameLine()
-    clicked = rom.ImGui.Button("Go")
-    if clicked then
-        GameplaySetElapsedTimeMultiplier({
-            ClearAll = true,
         })
     end
 end

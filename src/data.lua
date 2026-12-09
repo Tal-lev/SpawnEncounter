@@ -46,7 +46,7 @@ mod.EncounterDisplayOrder = {
             "TimeChallengeF",
             "PerfectClearChallengeF",
             "EliteChallengeF",
-            "CapturePointF",
+            --"CapturePointF",
             "DevotionTestF",
         },
         NPC = {
@@ -57,7 +57,7 @@ mod.EncounterDisplayOrder = {
             "NemesisCombatF",
             "NemesisCombatIntro",
             "NemesisRandomEvent",
-            "Story_Arachne_01",
+            --"Story_Arachne_01",
         },
     },
     Oceanus = {
@@ -500,7 +500,7 @@ if rom.mods['NikkelM-Zagreus_Journey'] then
     })
 end
 
-if rom.mods['JarlUlsfark-SWORNConstructs'] or rom.mods['SwornStuff-MonkSkelly'] then
+if rom.mods['JarlUlsfark-SWORNConstructs'] then
     table.insert(mod.BiomeDisplayOrder, "Wirral")
     table.insert(mod.BiomeDisplayOrder, "Cornwall")
     table.insert(mod.BiomeDisplayOrder, "DeepHarbor")
