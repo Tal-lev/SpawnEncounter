@@ -18,4 +18,4 @@ To install the mod, follow these simple steps:
 ## AI Usage Disclaimer
 
 - The majority of the mod's core logic was created by Generative AI based on my manually created SpawnEnemy mod.
-- The following AI model(s) were used to generate content included in this mod: `e.g. Gemini 4 Hydrogen Medium`
+- The following AI model(s) were used to generate content included in this mod: `Gemini 4 Hydrogen Medium` and `Claude Sonnet 5.5 low` 
