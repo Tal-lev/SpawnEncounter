@@ -1,10 +1,11 @@
-# Activate Encounter
+# SpawnEncounter
 
-Allows activating basegame and modded (`JarlUlsfark-SWORNConstructs`) encounters immediately from an ImGui menu.
+Allows activating basegame and modded encounters immediately from an ImGui menu.
 
 ## Features
 
 - Activate Encounters of your choice through ImGUI menu.
+- Support Zagreus_Journey, SWORN-Constructs.
 
 ## Install
 
