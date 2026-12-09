@@ -5,7 +5,7 @@ Allows activating basegame and modded encounters immediately from an ImGui menu.
 ## Features
 
 - Activate Encounters of your choice through ImGUI menu.
-- Support NikkelM-Zagreus_Journey, SWORN-Constructs.
+- Supports NikkelM-Zagreus_Journey, SWORN-Constructs.
 
 ## Install
 
