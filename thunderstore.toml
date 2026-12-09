@@ -5,7 +5,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "JarlUlsfark"
 name = "SpawnEncounter"
-versionNumber = "0.1.0"
+versionNumber = "1.0.0"
 description = "Allows activating encounters immediately from imgui menu"
 websiteUrl = "https://github.com/Tal-lev/ActivateEncounter"
 containsNsfwContent = false
